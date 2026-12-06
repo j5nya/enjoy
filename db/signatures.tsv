@@ -1,0 +1,820 @@
+# enjoy signature database
+# format: pattern | label | group | severity | boundary(0/1) | ram(0/1) | disk(0/1)
+
+# --- Clients & DLCs (248) ---
+nursultan | Чит-клиент Nursultan | client | high | 0 | 1 | 1
+nurikclient | Чит-клиент Nursultan (Nurik) | client | high | 0 | 1 | 1
+nursultan.fun | Домен чита Nursultan | client | high | 0 | 1 | 1
+celestialclient | Чит-клиент Celestial | client | high | 0 | 1 | 1
+celestialrecode | Чит-клиент Celestial Recode | client | high | 0 | 1 | 1
+ru/celestial | Пакет чита Celestial | client | high | 0 | 1 | 1
+org/celestial | Пакет чита Celestial | client | high | 0 | 1 | 1
+expensiveclient | Чит-клиент Expensive | client | high | 0 | 1 | 1
+im/expensive | Пакет чита Expensive | client | high | 0 | 1 | 1
+wtf/expensive | Пакет чита Expensive | client | high | 0 | 1 | 1
+ru/expensive | Пакет чита Expensive | client | high | 0 | 1 | 1
+expensive.su | Домен чита Expensive | client | high | 0 | 1 | 1
+excellentclient | Чит-клиент Excellent | client | high | 0 | 1 | 1
+dev/excellent | Пакет чита Excellent | client | high | 0 | 1 | 1
+excellentomni | Чит-клиент Excellent Omni | client | high | 0 | 1 | 1
+deltaclient | Чит-клиент DeltaClient | client | high | 0 | 1 | 1
+catlean | Чит-клиент Catlean | client | high | 1 | 1 | 1
+wexside | Чит-клиент Wexside | client | high | 1 | 1 | 1
+akrien | Чит-клиент Akrien | client | high | 1 | 1 | 1
+richclient | Чит-клиент RichClient | client | high | 0 | 1 | 1
+fun/rich/ | Пакет чита RichClient | client | high | 0 | 1 | 1
+deadcode | Чит-клиент DeadCode | client | high | 1 | 1 | 1
+mincedclient | Чит-клиент Minced | client | high | 0 | 1 | 1
+minced/ | Пакет чита Minced | client | high | 0 | 1 | 1
+wildclient | Чит-клиент WildClient | client | high | 0 | 1 | 1
+rockstarclient | Чит-клиент RockStar | client | high | 0 | 1 | 1
+moscow/rockstar | Пакет чита RockStar | client | high | 0 | 1 | 1
+evaware | Чит-клиент EvaWare | client | high | 0 | 1 | 1
+nightware | Чит-клиент NightWare | client | high | 0 | 1 | 1
+venusclient | Чит-клиент Venus | client | high | 0 | 1 | 1
+dettex | Чит-клиент Dettex | client | high | 1 | 1 | 1
+harukaclient | Чит-клиент Haruka | client | high | 0 | 1 | 1
+flugerclient | Чит-клиент Fluger | client | high | 0 | 1 | 1
+monotonclient | Чит-клиент Monoton | client | high | 0 | 1 | 1
+motionclient | Чит-клиент MotionClient | client | high | 0 | 1 | 1
+motion-client | Чит-клиент MotionClient | client | high | 0 | 1 | 1
+thunderhack | Чит-клиент ThunderHack | client | high | 0 | 1 | 1
+thunder/hack | Пакет чита ThunderHack | client | high | 0 | 1 | 1
+neverhook | Чит-клиент NeverHook | client | high | 0 | 1 | 1
+newcodeclient | Чит-клиент NewCode | client | high | 0 | 1 | 1
+ru/newcode | Пакет чита NewCode | client | high | 0 | 1 | 1
+dimasikclient | Чит-клиент Dimasik | client | high | 0 | 1 | 1
+relake | Чит-клиент Relake | client | high | 1 | 1 | 1
+troxill | Чит-клиент Troxill | client | high | 0 | 1 | 1
+sakuraware | Чит-клиент SakuraWare | client | high | 0 | 1 | 1
+zenithclient | Чит-клиент Zenith | client | high | 0 | 1 | 1
+cortexclient | Чит-клиент Cortex | client | high | 1 | 1 | 1
+doomsdayclient | Инжект-чит Doomsday | client | high | 0 | 1 | 1
+com/doomsday | Пакет чита Doomsday | client | high | 0 | 1 | 1
+slinky.gg | Инжект-чит Slinky | client | high | 0 | 1 | 1
+slinky_library | Библиотека чита Slinky | client | high | 0 | 1 | 1
+vape.gg | Инжект-чит Vape | client | high | 0 | 1 | 1
+vapev4 | Инжект-чит Vape V4 | client | high | 0 | 1 | 1
+vapelite | Инжект-чит Vape Lite | client | high | 0 | 1 | 1
+driplite | Инжект-чит Drip Lite | client | high | 0 | 1 | 1
+drip.gg | Домен чита Drip | client | high | 0 | 1 | 1
+dreamclient | Инжект-чит Dream | client | high | 0 | 1 | 1
+koidclient | Инжект-чит Koid | client | high | 0 | 1 | 1
+whiteout.lol | Инжект-чит Whiteout | client | high | 0 | 1 | 1
+entropy.club | Инжект-чит Entropy | client | high | 0 | 1 | 1
+prestigeclient | Чит-клиент Prestige | client | high | 0 | 1 | 1
+meteorclient | Чит-клиент Meteor Client | client | high | 0 | 1 | 1
+meteor-client | Чит-клиент Meteor Client | client | high | 0 | 1 | 1
+meteordevelopment | Пакет чита Meteor Client | client | high | 0 | 1 | 1
+wurstclient | Чит-клиент Wurst | client | high | 0 | 1 | 1
+net/wurstclient | Пакет чита Wurst | client | high | 0 | 1 | 1
+liquidbounce | Чит-клиент LiquidBounce | client | high | 0 | 1 | 1
+net/ccbluex | Пакет чита LiquidBounce | client | high | 0 | 1 | 1
+fdpclient | Чит-клиент FDPClient | client | high | 0 | 1 | 1
+aristois | Чит-клиент Aristois | client | high | 0 | 1 | 1
+futureclient | Чит-клиент Future | client | high | 0 | 1 | 1
+rusherhack | Чит-клиент RusherHack | client | high | 0 | 1 | 1
+bozeclient | Чит-клиент Boze | client | high | 0 | 1 | 1
+dev/boze/ | Пакет чита Boze | client | high | 0 | 1 | 1
+boze.dev | Домен чита Boze | client | high | 0 | 1 | 1
+mioclient | Чит-клиент MioClient | client | high | 0 | 1 | 1
+shorelineclient | Чит-клиент Shoreline | client | high | 0 | 1 | 1
+earthhack | Чит-клиент 3arthh4ck | client | high | 0 | 1 | 1
+3arthh4ck | Чит-клиент 3arthh4ck | client | high | 0 | 1 | 1
+bleachhack | Чит-клиент BleachHack | client | high | 0 | 1 | 1
+mathax | Чит-клиент MatHax | client | high | 0 | 1 | 1
+salhack | Чит-клиент SalHack | client | high | 0 | 1 | 1
+kamiblue | Чит-клиент KAMI Blue | client | high | 0 | 1 | 1
+impactclient | Чит-клиент Impact | client | high | 0 | 1 | 1
+riseclient | Чит-клиент Rise | client | high | 0 | 1 | 1
+novoline | Чит-клиент Novoline | client | high | 0 | 1 | 1
+tenacityclient | Чит-клиент Tenacity | client | high | 0 | 1 | 1
+augustusclient | Чит-клиент Augustus | client | high | 0 | 1 | 1
+ravenb+ | Чит-клиент Raven B+ | client | high | 0 | 1 | 1
+ravenb++ | Чит-клиент Raven B++ | client | high | 0 | 1 | 1
+ravenxd | Чит-клиент Raven XD | client | high | 0 | 1 | 1
+dev/lvstrng | Пакет чита Argon/Virgin (lvstrng) | client | high | 0 | 1 | 1
+argonclient | Чит-клиент Argon | client | high | 0 | 1 | 1
+baritone | Бот/Чит Baritone | client | high | 0 | 1 | 1
+seedcracker | Чит-мод SeedCracker | client | high | 0 | 1 | 1
+grimclient | Чит-клиент GrimClient | client | high | 0 | 1 | 1
+coffeeclient | Чит-клиент CoffeeClient | client | high | 0 | 1 | 1
+inertiaclient | Чит-клиент Inertia | client | high | 0 | 1 | 1
+karmaclient | Инжект-чит Karma | client | high | 0 | 1 | 1
+breezeclient | Чит-клиент Breeze | client | high | 0 | 1 | 1
+systemdlc | Чит-клиент SystemDLC | client | high | 0 | 1 | 1
+system_dlc | Чит-клиент SystemDLC | client | high | 0 | 1 | 1
+system dlc | Чит-клиент SystemDLC | client | high | 0 | 1 | 1
+systemloader | Чит-лоадер System Loader (SystemDLC) | client | high | 0 | 0 | 1
+system loader | Чит-лоадер System Loader (SystemDLC) | client | high | 0 | 1 | 1
+system_loader | Чит-лоадер System Loader (SystemDLC) | client | high | 0 | 1 | 1
+system-loader | Чит-лоадер System Loader (SystemDLC) | client | high | 0 | 1 | 1
+sysloader | Чит-лоадер System Loader (SystemDLC) | client | high | 0 | 1 | 1
+sysdlc | Чит-клиент SystemDLC | client | high | 0 | 1 | 1
+systemclient | Чит-клиент SystemClient | client | high | 0 | 1 | 1
+system-client | Чит-клиент SystemClient | client | high | 0 | 1 | 1
+liminar | Чит-клиент Liminar Ghost | client | high | 1 | 1 | 1
+liminarghost | Чит-клиент Liminar Ghost | client | high | 0 | 1 | 1
+liminar_ghost | Чит-клиент Liminar Ghost | client | high | 0 | 1 | 1
+liminar ghost | Чит-клиент Liminar Ghost | client | high | 0 | 1 | 1
+liminarclient | Чит-клиент Liminar Client | client | high | 0 | 1 | 1
+liminardlc | Чит-клиент LiminarDLC | client | high | 0 | 1 | 1
+liminarghost.fun | Домен чита Liminar Ghost | client | high | 0 | 1 | 1
+liminarclient.fun | Домен чита Liminar Client | client | high | 0 | 1 | 1
+googleemoloyer | Кряк Liminar Ghost (YouGame) | client | high | 0 | 1 | 1
+mhub | Чит-клиент MHub | client | high | 1 | 1 | 1
+sunsetclient | Инжект-чит Sunset | client | high | 0 | 1 | 1
+net/java/i.cl | Чит-клиент DoomsDay (net/java/i.cl) | client | high | 0 | 1 | 1
+system control panel | Лоадер System Control Panel (SystemDLC) | client | high | 0 | 1 | 1
+system injection | Инжектор System Injection (SystemDLC) | client | high | 0 | 1 | 1
+выбор чистого клиента | Подмена клиента SystemDLC («Выбор чистого клиента») | client | high | 0 | 1 | 0
+nightdlc | Чит-клиент NightDLC | client | high | 0 | 1 | 1
+night_dlc | Чит-клиент NightDLC | client | high | 0 | 1 | 1
+nightlydlc | Чит-клиент NightlyDLC | client | high | 0 | 1 | 1
+spectadlc | Чит-клиент SpectaDLC | client | high | 0 | 1 | 1
+divinedlc | Чит-клиент DivineDLC | client | high | 0 | 1 | 1
+zenithdlc | Чит-клиент ZenithDLC | client | high | 0 | 1 | 1
+moondlc | Чит-клиент MoonDLC | client | high | 0 | 1 | 1
+deltadlc | Чит-клиент DeltaDLC | client | high | 0 | 1 | 1
+spookydlc | Чит-клиент SpookyDLC | client | high | 0 | 1 | 1
+funtimedlc | Чит-клиент FunTimeDLC | client | high | 0 | 1 | 1
+holydlc | Чит-клиент HolyDLC | client | high | 0 | 1 | 1
+grimdlc | Чит-клиент GrimDLC | client | high | 0 | 1 | 1
+blooddlc | Чит-клиент BloodDLC | client | high | 0 | 1 | 1
+voiddlc | Чит-клиент VoidDLC | client | high | 0 | 1 | 1
+shadowdlc | Чит-клиент ShadowDLC | client | high | 0 | 1 | 1
+auradlc | Чит-клиент AuraDLC | client | high | 0 | 1 | 1
+winterdlc | Чит-клиент WinterDLC | client | high | 0 | 1 | 1
+stardlc | Чит-клиент StarDLC | client | high | 0 | 1 | 1
+icedlc | Чит-клиент IceDLC | client | high | 0 | 1 | 1
+fluxdlc | Чит-клиент FluxDLC | client | high | 0 | 1 | 1
+pulsedlc | Чит-клиент PulseDLC | client | high | 0 | 1 | 1
+novadlc | Чит-клиент NovaDLC | client | high | 0 | 1 | 1
+ghostdlc | Чит-клиент GhostDLC | client | high | 0 | 1 | 1
+ragedlc | Чит-клиент RageDLC | client | high | 0 | 1 | 1
+legitdlc | Чит-клиент LegitDLC | client | high | 0 | 1 | 1
+zerodlc | Чит-клиент ZeroDLC | client | high | 0 | 1 | 1
+hyperdlc | Чит-клиент HyperDLC | client | high | 0 | 1 | 1
+stormdlc | Чит-клиент StormDLC | client | high | 0 | 1 | 1
+darkdlc | Чит-клиент DarkDLC | client | high | 0 | 1 | 1
+skydlc | Чит-клиент SkyDLC | client | high | 0 | 1 | 1
+catlavan | Чит-клиент Catlavan | client | high | 0 | 1 | 1
+wyvernclient | Чит-клиент WyvernClient | client | high | 0 | 1 | 1
+toshibaclient | Чит-клиент Toshiba (паста YouGame) | client | high | 0 | 1 | 1
+solutionclient | Чит-клиент Solution | client | high | 0 | 1 | 1
+reallyvisuals | Чит-мод ReallyVisuals | client | medium | 0 | 1 | 1
+evovisuals | Чит-мод EvoVisuals | client | medium | 0 | 1 | 1
+kimikovisuals | Чит-мод KimikoVisuals | client | medium | 0 | 1 | 1
+pulsevisuals | Чит-мод PulseVisuals | client | medium | 0 | 1 | 1
+greatvisuals | Чит-мод GreatVisuals | client | medium | 0 | 1 | 1
+lomtikclient | Чит-клиент LomtikClient | client | high | 0 | 1 | 1
+divineclient | Чит-клиент DivineClient | client | high | 0 | 1 | 1
+shamonclient | Чит-клиент ShamonClient | client | high | 0 | 1 | 1
+mopsclient | Чит-клиент MopsClient (паста) | client | high | 0 | 1 | 1
+deathclient | Чит-клиент DeathClient (паста) | client | high | 0 | 1 | 1
+churkaclient | Чит-клиент ChurkaClient (паста) | client | high | 0 | 1 | 1
+restanceclient | Чит-клиент Restance (Monoton паста) | client | high | 0 | 1 | 1
+parusclient | Чит-клиент Parus | client | high | 0 | 1 | 1
+waveclient | Чит-клиент WaveClient | client | high | 0 | 1 | 1
+shardclient | Чит-клиент ShardClient | client | high | 0 | 1 | 1
+sternclient | Чит-клиент SternClient | client | high | 0 | 1 | 1
+euphoriaclient | Чит-клиент EuphoriaClient | client | high | 0 | 1 | 1
+wissendclient | Чит-клиент WissendClient | client | high | 0 | 1 | 1
+wissend | Чит-клиент Wissend | client | high | 1 | 1 | 1
+spookyclient | Чит-клиент SpookyClient | client | high | 0 | 1 | 1
+bladeclient | Чит-клиент BladeClient | client | high | 0 | 1 | 1
+nightxclient | Чит-клиент NightX | client | high | 0 | 1 | 1
+auroraclient | Чит-клиент AuroraClient | client | high | 0 | 1 | 1
+litkaclient | Чит-клиент LitkaClient | client | high | 0 | 1 | 1
+bebraclient | Чит-клиент BebraClient | client | high | 0 | 1 | 1
+arbuzclient | Чит-клиент ArbuzClient | client | high | 0 | 1 | 1
+koshkaclient | Чит-клиент KoshkaClient | client | high | 0 | 1 | 1
+valhallaclient | Чит-клиент Valhalla | client | high | 0 | 1 | 1
+valkyrieclient | Чит-клиент Valkyrie | client | high | 0 | 1 | 1
+eternityclient | Чит-клиент Eternity | client | high | 0 | 1 | 1
+exosware | Чит-клиент Exosware | client | high | 0 | 1 | 1
+pulsive | Чит-клиент Pulsive | client | high | 1 | 1 | 1
+vestigeclient | Чит-клиент Vestige | client | high | 0 | 1 | 1
+dortware | Чит-клиент Dortware | client | high | 0 | 1 | 1
+nightbounce | Чит-клиент NightBounce | client | high | 0 | 1 | 1
+crosssine | Чит-клиент CrossSine | client | high | 0 | 1 | 1
+ravenbs | Чит-клиент Raven BS | client | high | 1 | 1 | 1
+ravenb4 | Чит-клиент Raven B4 | client | high | 1 | 1 | 1
+ravenn+ | Чит-клиент Raven N+ | client | high | 0 | 1 | 1
+opalclient | Чит-клиент OpalClient | client | high | 0 | 1 | 1
+juulclient | Чит-клиент Juul | client | high | 0 | 1 | 1
+astolfoclient | Чит-клиент Astolfo | client | high | 0 | 1 | 1
+moonclient | Чит-клиент Moon | client | high | 0 | 1 | 1
+zerodayclient | Чит-клиент ZeroDay | client | high | 0 | 1 | 1
+fluxclient | Чит-клиент Flux | client | high | 0 | 1 | 1
+sigmaclient | Чит-клиент Sigma | client | high | 0 | 1 | 1
+jelloclient | Чит-клиент Sigma Jello | client | high | 0 | 1 | 1
+gothaj | Чит-клиент Gothaj | client | high | 1 | 1 | 1
+azuraclient | Чит-клиент Azura | client | high | 0 | 1 | 1
+vegaline | Чит-клиент VegaLine | client | high | 0 | 1 | 1
+huzuni | Чит-клиент Huzuni | client | high | 1 | 1 | 1
+nodusclient | Чит-клиент Nodus | client | high | 0 | 1 | 1
+wolframclient | Чит-клиент Wolfram | client | high | 0 | 1 | 1
+skillclient | Чит-клиент SkillClient | client | high | 0 | 1 | 1
+flareclient | Чит-клиент Flare | client | high | 0 | 1 | 1
+remixclient | Чит-клиент Remix | client | high | 0 | 1 | 1
+hanabiclient | Чит-клиент Hanabi | client | high | 0 | 1 | 1
+phobosclient | Чит-клиент Phobos | client | high | 0 | 1 | 1
+konasclient | Чит-клиент Konas | client | high | 0 | 1 | 1
+pyroclient | Чит-клиент Pyro | client | high | 0 | 1 | 1
+abyssclient | Чит-клиент Abyss | client | high | 0 | 1 | 1
+catalystclient | Чит-клиент Catalyst | client | high | 0 | 1 | 1
+wurstplus | Чит-клиент Wurst+ | client | high | 0 | 1 | 1
+trollhack | Чит-клиент TrollHack | client | high | 0 | 1 | 1
+alienclient | Чит-клиент AlienClient | client | high | 0 | 1 | 1
+blackoutclient | Чит-клиент Blackout | client | high | 0 | 1 | 1
+trouserstreak | Чит-аддон Trouser-Streak (Meteor) | client | high | 0 | 1 | 1
+meteorrejects | Чит-аддон Meteor Rejects | client | high | 0 | 1 | 1
+higtools | Чит-аддон HIG Tools | client | high | 0 | 1 | 1
+numbyhack | Чит-аддон NumbyHack | client | high | 0 | 1 | 1
+venomhack | Чит-аддон Venomhack | client | high | 0 | 1 | 1
+bananaplus | Чит-аддон Banana+ | client | high | 0 | 1 | 1
+calypsoclient | Чит-клиент Calypso | client | high | 0 | 1 | 1
+ragnarokclient | Чит-клиент Ragnarok | client | high | 0 | 1 | 1
+kryptonclient | Чит-клиент Krypton | client | high | 0 | 1 | 1
+excaliburclient | Чит-клиент Excalibur | client | high | 0 | 1 | 1
+griefclient | Чит-клиент GriefClient | client | high | 0 | 1 | 1
+pasterclient | Чит-паста PasterClient | client | high | 0 | 1 | 1
+expensivereloaded | Чит-клиент Expensive Reloaded | client | high | 0 | 1 | 1
+excellentrecode | Чит-клиент Excellent Recode | client | high | 0 | 1 | 1
+nursultannextgen | Чит-клиент Nursultan Nextgen | client | high | 0 | 1 | 1
+nursultanalpha | Чит-клиент Nursultan Alpha | client | high | 0 | 1 | 1
+celestialpremium | Чит-клиент Celestial Premium | client | high | 0 | 1 | 1
+celestialfree | Чит-клиент Celestial Free | client | high | 0 | 1 | 1
+rockstarfree | Чит-клиент Rockstar Free | client | high | 0 | 1 | 1
+evawarev3 | Чит-клиент EvaWare V3 | client | high | 0 | 1 | 1
+deltarecode | Чит-клиент Delta Recode | client | high | 0 | 1 | 1
+akrienpremium | Чит-клиент Akrien Premium | client | high | 0 | 1 | 1
+wexsiderecode | Чит-клиент Wexside Recode | client | high | 0 | 1 | 1
+mincedrecode | Чит-клиент Minced Recode | client | high | 0 | 1 | 1
+wildrecode | Чит-клиент Wild Recode | client | high | 0 | 1 | 1
+monotonrecode | Чит-клиент Monoton Recode | client | high | 0 | 1 | 1
+harukarecode | Чит-клиент Haruka Recode | client | high | 0 | 1 | 1
+flugernew | Чит-клиент Fluger New | client | high | 0 | 1 | 1
+dimasikrecode | Чит-клиент Dimasik Recode | client | high | 0 | 1 | 1
+catleanrecode | Чит-клиент Catlean Recode | client | high | 0 | 1 | 1
+virginclient | Гост-чит VirginClient | client | high | 0 | 1 | 1
+skidsense | Гост-чит SkidSense | client | high | 0 | 1 | 1
+lithiumlite | Гост-чит Lithium Lite | client | high | 0 | 1 | 1
+myauclient | Гост-чит Myau | client | high | 0 | 1 | 1
+
+# --- Combat Modules (172) ---
+killaura | Модуль KillAura | combat | high | 0 | 1 | 1
+kill_aura | Модуль KillAura | combat | high | 0 | 1 | 1
+attackaura | Модуль AttackAura | combat | high | 0 | 1 | 1
+attack_aura | Модуль AttackAura | combat | high | 0 | 1 | 1
+multiaura | Модуль MultiAura | combat | high | 0 | 1 | 1
+legitaura | Модуль LegitAura | combat | high | 0 | 1 | 1
+tpaura | Модуль TPAura | combat | high | 1 | 1 | 1
+triggerbot | Модуль TriggerBot | combat | high | 0 | 1 | 1
+trigger_bot | Модуль TriggerBot | combat | high | 0 | 1 | 1
+aimassist | Модуль AimAssist | combat | high | 0 | 1 | 1
+aim_assist | Модуль AimAssist | combat | high | 0 | 1 | 1
+jumpreset | Модуль JumpReset | combat | high | 0 | 1 | 1
+jump_reset | Модуль JumpReset | combat | high | 0 | 1 | 1
+hitselect | Модуль HitSelect | combat | high | 0 | 1 | 1
+hit_select | Модуль HitSelect | combat | high | 0 | 1 | 1
+legitbot | Модуль LegitBot / AimAssist | combat | high | 0 | 1 | 1
+autoblock | Модуль AutoBlock | combat | high | 1 | 1 | 1
+fastcrystal | Модуль FastCrystal | combat | high | 0 | 1 | 1
+crystaloptimizer | Модуль CrystalOptimizer | combat | high | 0 | 1 | 1
+autoanchor | Модуль AutoAnchor | combat | high | 0 | 1 | 1
+anchorswap | Модуль AnchorSwap | combat | high | 0 | 1 | 1
+maceswap | Модуль MaceSwap | combat | high | 0 | 1 | 1
+breachswap | Модуль BreachSwap | combat | high | 0 | 1 | 1
+attributeswap | Модуль AttributeSwap | combat | high | 0 | 1 | 1
+attribute_swap | Модуль AttributeSwap | combat | high | 0 | 1 | 1
+stunslam | Модуль StunSlam | combat | high | 0 | 1 | 1
+aimbot | Модуль AimBot | combat | high | 1 | 1 | 1
+silentaim | Модуль SilentAim | combat | high | 0 | 1 | 1
+silent_aim | Модуль SilentAim | combat | high | 0 | 1 | 1
+smoothaim | Модуль SmoothAim | combat | high | 0 | 1 | 1
+hitboxes | Модуль HitBoxes | combat | high | 1 | 0 | 1
+hitboxexpand | Модуль Hitbox Expand | combat | high | 0 | 1 | 1
+hitboxsize | Настройка Hitbox Size | combat | high | 0 | 1 | 1
+hitboxmodule | Модуль HitBox | combat | high | 0 | 1 | 1
+combat/hitbox | Пакет модуля HitBox | combat | high | 0 | 1 | 1
+modules/hitbox | Пакет модуля HitBox | combat | high | 0 | 1 | 1
+reachmodule | Модуль Reach | combat | high | 0 | 1 | 1
+combat/reach | Пакет модуля Reach | combat | high | 0 | 1 | 1
+modules/reach | Пакет модуля Reach | combat | high | 0 | 1 | 1
+attackreach | Модуль AttackReach | combat | high | 0 | 1 | 1
+reachhack | Модуль ReachHack | combat | high | 0 | 1 | 1
+antiknockback | Модуль AntiKnockback (Velocity) | combat | high | 0 | 1 | 1
+anti_knockback | Модуль AntiKnockback (Velocity) | combat | high | 0 | 1 | 1
+antikb | Модуль AntiKB (Velocity) | combat | high | 1 | 1 | 1
+velocitymodule | Модуль Velocity (Анти-отдача) | combat | high | 0 | 1 | 1
+combat/velocity | Пакет модуля Velocity | combat | high | 0 | 1 | 1
+modules/velocity | Пакет модуля Velocity | combat | high | 0 | 1 | 1
+autocrit | Модуль AutoCrit / Criticals | combat | high | 0 | 1 | 1
+criticals | Модуль Criticals | combat | high | 1 | 0 | 1
+autocrystal | Модуль AutoCrystal | combat | high | 0 | 1 | 1
+crystalaura | Модуль CrystalAura | combat | high | 0 | 1 | 1
+anchoraura | Модуль AnchorAura | combat | high | 0 | 1 | 1
+autototem | Модуль AutoTotem | combat | high | 0 | 1 | 1
+auto_totem | Модуль AutoTotem | combat | high | 0 | 1 | 1
+autoarmor | Модуль AutoArmor | combat | high | 0 | 1 | 1
+autogapple | Модуль AutoGapple | combat | high | 0 | 1 | 1
+autopotion | Модуль AutoPotion | combat | high | 0 | 1 | 1
+autosoup | Модуль AutoSoup | combat | high | 0 | 1 | 1
+autoswap | Модуль AutoSwap | combat | high | 0 | 1 | 1
+elytraswap | Модуль ElytraSwap | combat | high | 0 | 1 | 1
+shieldbreaker | Модуль ShieldBreaker | combat | high | 0 | 1 | 1
+targetstrafe | Модуль TargetStrafe | combat | high | 0 | 1 | 1
+backtrack | Модуль Backtrack | combat | high | 1 | 1 | 1
+lagrange | Модуль LagRange / FakeLag | combat | high | 1 | 1 | 1
+fakelag | Модуль FakeLag | combat | high | 1 | 1 | 1
+keepsprint | Модуль KeepSprint | combat | high | 0 | 1 | 1
+superknockback | Модуль SuperKnockback | combat | high | 0 | 1 | 1
+sprintreset | Модуль SprintReset / WTap | combat | high | 0 | 1 | 1
+autoclicker | Модуль/программа AutoClicker | combat | high | 0 | 1 | 1
+auto_clicker | Модуль/программа AutoClicker | combat | high | 0 | 1 | 1
+leftclicker | Модуль LeftClicker | combat | high | 0 | 1 | 1
+rightclicker | Модуль RightClicker | combat | high | 0 | 1 | 1
+nohitdelay | Модуль NoHitDelay | combat | high | 0 | 1 | 1
+noattackdelay | Модуль NoAttackDelay | combat | high | 0 | 1 | 1
+bowaim | Модуль BowAim | combat | high | 1 | 1 | 1
+fastbow | Модуль FastBow | combat | high | 1 | 1 | 1
+antibot | Модуль AntiBot | combat | medium | 1 | 0 | 1
+autoattack | Модуль AutoAttack | combat | high | 0 | 1 | 1
+surround | Модуль Surround | combat | medium | 1 | 0 | 1
+selftrap | Модуль SelfTrap | combat | high | 0 | 1 | 1
+holefiller | Модуль HoleFiller | combat | high | 0 | 1 | 1
+functions/impl/combat | Пакет боевых чит-модулей (база Expensive) | combat | high | 0 | 1 | 1
+modules/impl/combat | Пакет боевых чит-модулей (база Zenith/Excellent/Rich) | combat | high | 0 | 1 | 1
+module/impl/combat | Пакет боевых чит-модулей (паста) | combat | high | 0 | 1 | 1
+features/impl/combat | Пакет боевых чит-модулей (база ThunderHack/паста) | combat | high | 0 | 1 | 1
+feature/impl/combat | Пакет боевых чит-модулей (паста) | combat | high | 0 | 1 | 1
+kill-aura | Модуль KillAura | combat | high | 0 | 1 | 1
+attack-aura | Модуль AttackAura | combat | high | 0 | 1 | 1
+hitaura | Модуль HitAura (KillAura) | combat | high | 0 | 1 | 1
+hit_aura | Модуль HitAura (KillAura) | combat | high | 0 | 1 | 1
+hit-aura | Модуль HitAura (KillAura) | combat | high | 0 | 1 | 1
+combataura | Модуль CombatAura (KillAura) | combat | high | 0 | 1 | 1
+combat_aura | Модуль CombatAura (KillAura) | combat | high | 0 | 1 | 1
+pvpaura | Модуль PvPAura (KillAura) | combat | high | 0 | 1 | 1
+pvp_aura | Модуль PvPAura (KillAura) | combat | high | 0 | 1 | 1
+rageaura | Модуль RageAura (KillAura) | combat | high | 0 | 1 | 1
+rage_aura | Модуль RageAura (KillAura) | combat | high | 0 | 1 | 1
+multi_aura | Модуль MultiAura | combat | high | 0 | 1 | 1
+legit_aura | Модуль LegitAura | combat | high | 0 | 1 | 1
+tp_aura | Модуль TPAura | combat | high | 0 | 1 | 1
+aimaura | Модуль AimAura | combat | high | 0 | 1 | 1
+aim_aura | Модуль AimAura | combat | high | 0 | 1 | 1
+swordaura | Модуль SwordAura | combat | high | 0 | 1 | 1
+maceaura | Модуль MaceAura | combat | high | 0 | 1 | 1
+mace_aura | Модуль MaceAura | combat | high | 0 | 1 | 1
+clickaura | Модуль ClickAura | combat | high | 0 | 1 | 1
+click_aura | Модуль ClickAura | combat | high | 0 | 1 | 1
+trigger_aura | Модуль TriggerAura | combat | high | 0 | 1 | 1
+fightbot | Модуль FightBot | combat | high | 0 | 1 | 1
+auto_attack | Модуль AutoAttack | combat | high | 0 | 1 | 1
+autohit | Модуль AutoHit | combat | high | 1 | 1 | 1
+auto_hit | Модуль AutoHit | combat | high | 0 | 1 | 1
+autostrike | Модуль AutoStrike | combat | high | 0 | 1 | 1
+auramodule | Модуль Aura (KillAura) | combat | high | 0 | 1 | 1
+aura_module | Модуль Aura (KillAura) | combat | high | 0 | 1 | 1
+combat/aura | Пакет модуля Aura (KillAura) | combat | high | 0 | 1 | 1
+modules/aura | Пакет модуля Aura (KillAura) | combat | high | 0 | 1 | 1
+crystal_aura | Модуль CrystalAura | combat | high | 1 | 1 | 1
+auto_crystal | Модуль AutoCrystal | combat | high | 0 | 1 | 1
+anchor_aura | Модуль AnchorAura | combat | high | 0 | 1 | 1
+auto_anchor | Модуль AutoAnchor | combat | high | 0 | 1 | 1
+bedaura | Модуль BedAura / BedNuker | combat | high | 0 | 1 | 1
+bed_aura | Модуль BedAura | combat | high | 0 | 1 | 1
+bedfucker | Модуль BedFucker | combat | high | 0 | 1 | 1
+bednuker | Модуль BedNuker | combat | high | 0 | 1 | 1
+tntaura | Модуль TntAura | combat | high | 0 | 1 | 1
+bow_aim | Модуль BowAim | combat | high | 0 | 1 | 1
+bowaimbot | Модуль BowAimbot | combat | high | 0 | 1 | 1
+bowspam | Модуль BowSpam | combat | high | 1 | 1 | 1
+fast_bow | Модуль FastBow | combat | high | 0 | 1 | 1
+aim_bot | Модуль AimBot | combat | high | 1 | 1 | 1
+smooth_aim | Модуль SmoothAim | combat | high | 0 | 1 | 1
+aimlock | Модуль AimLock | combat | high | 1 | 1 | 1
+aimsnap | Модуль AimSnap | combat | high | 1 | 1 | 1
+targetlock | Модуль TargetLock | combat | high | 0 | 1 | 1
+hitbox_expand | Модуль Hitbox Expand | combat | high | 0 | 1 | 1
+hitboxmod | Модуль HitBox | combat | high | 0 | 1 | 1
+expandhitbox | Модуль ExpandHitbox | combat | high | 0 | 1 | 1
+reachmod | Модуль Reach | combat | high | 0 | 1 | 1
+entityreach | Модуль EntityReach | combat | high | 0 | 1 | 1
+blockreach | Модуль BlockReach | combat | high | 0 | 1 | 1
+extrareach | Модуль ExtraReach | combat | high | 0 | 1 | 1
+extra_reach | Модуль ExtraReach | combat | high | 0 | 1 | 1
+anti_kb | Модуль AntiKB | combat | high | 1 | 1 | 1
+noknockback | Модуль NoKnockback | combat | high | 0 | 1 | 1
+velocitymod | Модуль Velocity | combat | high | 1 | 1 | 1
+auto_crit | Модуль AutoCrit | combat | high | 0 | 1 | 1
+packetcrits | Модуль PacketCrits | combat | high | 0 | 1 | 1
+minicrits | Модуль MiniCrits | combat | high | 0 | 1 | 1
+smartcrits | Модуль SmartCrits | combat | high | 0 | 1 | 1
+offhandtotem | Модуль OffhandTotem | combat | high | 0 | 1 | 1
+auto_armor | Модуль AutoArmor | combat | high | 0 | 1 | 1
+auto_gapple | Модуль AutoGapple | combat | high | 0 | 1 | 1
+autogap | Модуль AutoGap | combat | high | 1 | 1 | 1
+auto_potion | Модуль AutoPotion | combat | high | 0 | 1 | 1
+autopot | Модуль AutoPot | combat | high | 1 | 1 | 1
+auto_pot | Модуль AutoPot | combat | high | 0 | 1 | 1
+potionthrower | Модуль PotionThrower | combat | high | 0 | 1 | 1
+auto_soup | Модуль AutoSoup | combat | high | 0 | 1 | 1
+auto_swap | Модуль AutoSwap | combat | high | 0 | 1 | 1
+elytra_swap | Модуль ElytraSwap | combat | high | 0 | 1 | 1
+chestplateswap | Модуль ChestplateSwap | combat | high | 0 | 1 | 1
+mace_swap | Модуль MaceSwap | combat | high | 0 | 1 | 1
+macekill | Модуль MaceKill | combat | high | 0 | 1 | 1
+shield_breaker | Модуль ShieldBreaker | combat | high | 0 | 1 | 1
+axebreaker | Модуль AxeBreaker | combat | high | 0 | 1 | 1
+fake_lag | Модуль FakeLag | combat | high | 0 | 1 | 1
+target_strafe | Модуль TargetStrafe | combat | high | 0 | 1 | 1
+keep_sprint | Модуль KeepSprint | combat | high | 0 | 1 | 1
+superkb | Модуль SuperKB | combat | high | 1 | 1 | 1
+wtapmodule | Модуль WTap | combat | high | 0 | 1 | 1
+stapmodule | Модуль STap | combat | high | 0 | 1 | 1
+jitterclick | Модуль JitterClick | combat | high | 0 | 1 | 1
+butterflyclick | Модуль ButterflyClick | combat | high | 0 | 1 | 1
+no_hit_delay | Модуль NoHitDelay | combat | high | 0 | 1 | 1
+no_attack_delay | Модуль NoAttackDelay | combat | high | 0 | 1 | 1
+anti_bot | Модуль AntiBot | combat | medium | 0 | 1 | 1
+autoexplosion | Модуль AutoExplosion | combat | high | 0 | 1 | 1
+auto_explosion | Модуль AutoExplosion | combat | high | 0 | 1 | 1
+clickpearl | Модуль ClickPearl | combat | medium | 0 | 1 | 1
+click_pearl | Модуль ClickPearl | combat | medium | 0 | 1 | 1
+clickfriend | Модуль ClickFriend | combat | medium | 0 | 1 | 1
+pearltarget | Модуль PearlTarget | combat | high | 0 | 1 | 1
+
+# --- Visual & Render Modules (80) ---
+wallhack | Модуль Wallhack | visual | high | 0 | 1 | 1
+playeresp | Модуль PlayerESP | visual | high | 0 | 1 | 1
+entityesp | Модуль EntityESP | visual | high | 0 | 1 | 1
+chestesp | Модуль ChestESP | visual | high | 0 | 1 | 1
+storageesp | Модуль StorageESP | visual | high | 0 | 1 | 1
+blockesp | Модуль BlockESP | visual | high | 0 | 1 | 1
+itemesp | Модуль ItemESP | visual | high | 1 | 1 | 1
+mobesp | Модуль MobESP | visual | high | 1 | 1 | 1
+bedesp | Модуль BedESP | visual | high | 1 | 1 | 1
+holeesp | Модуль HoleESP | visual | high | 1 | 1 | 1
+boxesp | Модуль BoxESP | visual | high | 1 | 1 | 1
+glowesp | Модуль GlowESP | visual | high | 1 | 1 | 1
+targetesp | Модуль TargetESP | visual | high | 0 | 1 | 1
+espmodule | Модуль ESP | visual | high | 0 | 1 | 1
+render/esp | Пакет модуля ESP | visual | high | 0 | 1 | 1
+visual/esp | Пакет модуля ESP | visual | high | 0 | 1 | 1
+modules/esp | Пакет модуля ESP | visual | high | 0 | 1 | 1
+chams | Модуль Chams (сквозь стены) | visual | high | 1 | 1 | 1
+tracers | Модуль Tracers (линии к игрокам) | visual | high | 1 | 1 | 1
+truesight | Модуль TrueSight (видит невидимых) | visual | high | 0 | 1 | 1
+antiinvis | Модуль AntiInvis (видит невидимых) | visual | high | 0 | 1 | 1
+seeinvis | Модуль SeeInvis | visual | high | 0 | 1 | 1
+xray | Модуль/Пак XRay | visual | high | 1 | 1 | 1
+x-ray | Модуль/Пак X-Ray | visual | high | 0 | 1 | 1
+cavefinder | Модуль CaveFinder | visual | high | 0 | 1 | 1
+basefinder | Модуль BaseFinder | visual | high | 0 | 1 | 1
+freecam | Модуль Freecam | visual | high | 1 | 1 | 1
+targethud | Элемент чита TargetHUD | visual | high | 0 | 1 | 1
+jumpcircles | Визуал чита JumpCircles | visual | medium | 0 | 1 | 1
+chinahat | Визуал чита ChinaHat | visual | medium | 0 | 1 | 1
+nohurtcam | Модуль NoHurtCam | visual | medium | 0 | 1 | 1
+nametags | Модуль NameTags | visual | medium | 1 | 0 | 1
+streambypass | Модуль StreamBypass (скрытие чита от демки экрана) | visual | high | 1 | 1 | 1
+functions/impl/render | Пакет визуальных чит-модулей (база Expensive) | visual | high | 0 | 1 | 1
+modules/impl/render | Пакет визуальных чит-модулей (база Zenith/Excellent/Rich) | visual | high | 0 | 1 | 1
+module/impl/render | Пакет визуальных чит-модулей (паста) | visual | high | 0 | 1 | 1
+features/impl/render | Пакет визуальных чит-модулей (база ThunderHack/паста) | visual | high | 0 | 1 | 1
+wall_hack | Модуль Wallhack | visual | high | 0 | 1 | 1
+player_esp | Модуль PlayerESP | visual | high | 0 | 1 | 1
+entity_esp | Модуль EntityESP | visual | high | 0 | 1 | 1
+chest_esp | Модуль ChestESP | visual | high | 0 | 1 | 1
+storage_esp | Модуль StorageESP | visual | high | 0 | 1 | 1
+block_esp | Модуль BlockESP | visual | high | 0 | 1 | 1
+item_esp | Модуль ItemESP | visual | high | 0 | 1 | 1
+mob_esp | Модуль MobESP | visual | high | 1 | 1 | 1
+bed_esp | Модуль BedESP | visual | high | 1 | 1 | 1
+hole_esp | Модуль HoleESP | visual | high | 0 | 1 | 1
+box_esp | Модуль BoxESP | visual | high | 1 | 1 | 1
+glow_esp | Модуль GlowESP | visual | high | 0 | 1 | 1
+outlineesp | Модуль OutlineESP | visual | high | 0 | 1 | 1
+target_esp | Модуль TargetESP | visual | high | 0 | 1 | 1
+esp_module | Модуль ESP | visual | high | 0 | 1 | 1
+true_sight | Модуль TrueSight | visual | high | 0 | 1 | 1
+anti_invis | Модуль AntiInvis | visual | high | 0 | 1 | 1
+seeinvisibles | Модуль SeeInvisibles | visual | high | 0 | 1 | 1
+see_invisibles | Модуль SeeInvisibles | visual | high | 0 | 1 | 1
+xraybypass | Модуль XRayBypass | visual | high | 0 | 1 | 1
+ancientxray | Модуль AncientXRay (Незерит XRay) | visual | high | 0 | 1 | 1
+debrisxray | Модуль DebrisXRay (Незерит XRay) | visual | high | 0 | 1 | 1
+orefinder | Модуль OreFinder | visual | high | 1 | 1 | 1
+ore_finder | Модуль OreFinder | visual | high | 0 | 1 | 1
+diamondfinder | Модуль DiamondFinder | visual | high | 0 | 1 | 1
+cave_finder | Модуль CaveFinder | visual | high | 0 | 1 | 1
+base_finder | Модуль BaseFinder | visual | high | 0 | 1 | 1
+stashfinder | Модуль StashFinder | visual | high | 0 | 1 | 1
+stash_finder | Модуль StashFinder | visual | high | 0 | 1 | 1
+chunkfinder | Модуль ChunkFinder | visual | high | 0 | 1 | 1
+free_cam | Модуль Freecam | visual | high | 0 | 1 | 1
+target_hud | Элемент чита TargetHUD | visual | high | 0 | 1 | 1
+jumpcircle | Визуал чита JumpCircle | visual | medium | 0 | 1 | 1
+jump_circle | Визуал чита JumpCircle | visual | medium | 0 | 1 | 1
+china_hat | Визуал чита ChinaHat | visual | medium | 0 | 1 | 1
+no_hurt_cam | Модуль NoHurtCam | visual | medium | 0 | 1 | 1
+noserverrot | Модуль NoServerRot | visual | high | 0 | 1 | 1
+noserverdesync | Модуль NoServerDesync | visual | high | 0 | 1 | 1
+entityarrows | Модуль EntityArrows (стрелки к игрокам) | visual | high | 0 | 1 | 1
+stafflist | Модуль StaffList (детектор модерации) | visual | high | 0 | 1 | 1
+staffstatistic | Модуль StaffStatistic (детектор модерации) | visual | high | 0 | 1 | 1
+admindetector | Модуль AdminDetector | visual | high | 0 | 1 | 1
+spectatorlist | Модуль SpectatorList | visual | high | 0 | 1 | 1
+
+# --- Movement Modules (94) ---
+elytrafly | Модуль ElytraFly | movement | high | 1 | 1 | 1
+elytrabounce | Модуль ElytraBounce | movement | high | 0 | 1 | 1
+elytratarget | Модуль ElytraTarget | movement | high | 0 | 1 | 1
+elytrabooster | Модуль ElytraBooster | movement | high | 0 | 1 | 1
+packetfly | Модуль PacketFly | movement | high | 0 | 1 | 1
+boatfly | Модуль BoatFly | movement | high | 1 | 1 | 1
+flymodule | Модуль Fly | movement | high | 0 | 1 | 1
+movement/fly | Пакет модуля Fly | movement | high | 0 | 1 | 1
+modules/fly | Пакет модуля Fly | movement | high | 0 | 1 | 1
+speedhack | Модуль SpeedHack | movement | high | 0 | 1 | 1
+speedmine | Модуль SpeedMine | movement | high | 1 | 1 | 1
+timermodule | Модуль Timer | movement | high | 0 | 1 | 1
+timerhack | Модуль TimerHack | movement | high | 1 | 1 | 1
+tickshift | Модуль TickShift | movement | high | 0 | 1 | 1
+nofall | Модуль NoFall | movement | high | 1 | 1 | 1
+noslowdown | Модуль NoSlowdown | movement | high | 0 | 1 | 1
+noslow | Модуль NoSlow | movement | high | 1 | 1 | 1
+nojumpdelay | Модуль NoJumpDelay | movement | medium | 0 | 1 | 1
+noclip | Модуль NoClip | movement | high | 1 | 0 | 1
+vclip | Модуль VClip (телепорт сквозь блоки) | movement | high | 1 | 1 | 1
+hclip | Модуль HClip | movement | high | 1 | 1 | 1
+waterwalk | Модуль WaterWalk / Jesus | movement | high | 0 | 1 | 1
+jesusmodule | Модуль Jesus | movement | high | 0 | 1 | 1
+airjump | Модуль AirJump | movement | high | 1 | 1 | 1
+highjump | Модуль HighJump | movement | high | 1 | 1 | 1
+longjump | Модуль LongJump | movement | high | 1 | 1 | 1
+scaffold | Модуль Scaffold | movement | high | 1 | 0 | 1
+scaffoldmodule | Модуль Scaffold | movement | high | 0 | 1 | 1
+scaffoldwalk | Модуль ScaffoldWalk | movement | high | 0 | 1 | 1
+scaffold_walk | Модуль ScaffoldWalk | movement | high | 0 | 1 | 1
+autoscaffold | Модуль AutoScaffold | movement | high | 0 | 1 | 1
+safewalk | Модуль SafeWalk | movement | high | 1 | 1 | 1
+fastbridge | Модуль FastBridge | movement | high | 0 | 1 | 1
+airplace | Модуль AirPlace | movement | high | 1 | 1 | 1
+fastplace | Модуль FastPlace | movement | medium | 1 | 1 | 1
+fastbreak | Модуль FastBreak | movement | high | 1 | 1 | 1
+nuker | Модуль Nuker | movement | high | 1 | 1 | 1
+invmove | Модуль InvMove (движение в инвентаре) | movement | high | 1 | 1 | 1
+guimove | Модуль GuiMove (движение в инвентаре) | movement | high | 1 | 1 | 1
+cheststealer | Модуль ChestStealer | movement | high | 0 | 1 | 1
+invcleaner | Модуль InvCleaner | movement | medium | 0 | 1 | 1
+antiweb | Модуль AntiWeb | movement | high | 1 | 1 | 1
+antivoid | Модуль AntiVoid | movement | high | 0 | 1 | 1
+autotool | Модуль AutoTool | movement | medium | 0 | 1 | 1
+autofish | Модуль AutoFish | movement | medium | 0 | 1 | 1
+automine | Модуль AutoMine | movement | high | 1 | 1 | 1
+functions/impl/movement | Пакет чит-модулей движения (база Expensive) | movement | high | 0 | 1 | 1
+functions/impl/player | Пакет чит-модулей игрока (база Expensive) | movement | high | 0 | 1 | 1
+modules/impl/movement | Пакет чит-модулей движения (база Zenith/Excellent/Rich) | movement | high | 0 | 1 | 1
+features/impl/movement | Пакет чит-модулей движения (база ThunderHack/паста) | movement | high | 0 | 1 | 1
+elytra_fly | Модуль ElytraFly | movement | high | 1 | 1 | 1
+elytra_bounce | Модуль ElytraBounce | movement | high | 0 | 1 | 1
+elytra_target | Модуль ElytraTarget | movement | high | 0 | 1 | 1
+elytra_booster | Модуль ElytraBooster | movement | high | 0 | 1 | 1
+elytramotion | Модуль ElytraMotion | movement | high | 0 | 1 | 1
+elytrahelper | Модуль ElytraHelper | movement | medium | 0 | 1 | 1
+elytra_helper | Модуль ElytraHelper | movement | medium | 0 | 1 | 1
+fireworkboost | Модуль FireworkBoost | movement | high | 0 | 1 | 1
+packet_fly | Модуль PacketFly | movement | high | 0 | 1 | 1
+boat_fly | Модуль BoatFly | movement | high | 0 | 1 | 1
+creativefly | Модуль CreativeFly | movement | high | 0 | 1 | 1
+jetpackfly | Модуль JetpackFly | movement | high | 0 | 1 | 1
+speed_hack | Модуль SpeedHack | movement | high | 0 | 1 | 1
+speed_mine | Модуль SpeedMine | movement | high | 0 | 1 | 1
+waterspeed | Модуль WaterSpeed | movement | high | 1 | 1 | 1
+water_speed | Модуль WaterSpeed | movement | high | 0 | 1 | 1
+timer_hack | Модуль TimerHack | movement | high | 0 | 1 | 1
+tick_shift | Модуль TickShift | movement | high | 0 | 1 | 1
+no_fall | Модуль NoFall | movement | high | 1 | 1 | 1
+no_slowdown | Модуль NoSlowdown | movement | high | 0 | 1 | 1
+no_slow | Модуль NoSlow | movement | high | 1 | 1 | 1
+no_jump_delay | Модуль NoJumpDelay | movement | medium | 0 | 1 | 1
+nopush | Модуль NoPush | movement | medium | 1 | 1 | 1
+no_push | Модуль NoPush | movement | medium | 1 | 1 | 1
+noweb | Модуль NoWeb | movement | high | 1 | 1 | 1
+no_web | Модуль NoWeb | movement | high | 1 | 1 | 1
+anti_web | Модуль AntiWeb | movement | high | 0 | 1 | 1
+no_clip | Модуль NoClip | movement | high | 0 | 0 | 1
+water_walk | Модуль WaterWalk | movement | high | 0 | 1 | 1
+airstuck | Модуль AirStuck (зависание в воздухе) | movement | high | 0 | 1 | 1
+air_stuck | Модуль AirStuck | movement | high | 0 | 1 | 1
+safe_walk | Модуль SafeWalk | movement | high | 0 | 1 | 1
+fast_bridge | Модуль FastBridge | movement | high | 0 | 1 | 1
+air_place | Модуль AirPlace | movement | high | 0 | 1 | 1
+fast_place | Модуль FastPlace | movement | medium | 0 | 1 | 1
+fast_break | Модуль FastBreak | movement | high | 0 | 1 | 1
+fastshulkerbreak | Модуль FastShulkerBreak | movement | high | 0 | 1 | 1
+fastexp | Модуль FastEXP | movement | medium | 1 | 1 | 1
+fast_exp | Модуль FastEXP | movement | medium | 0 | 1 | 1
+inv_move | Модуль InvMove | movement | high | 0 | 1 | 1
+inventorymove | Модуль InventoryMove | movement | high | 0 | 1 | 1
+gui_move | Модуль GuiMove | movement | high | 0 | 1 | 1
+chest_stealer | Модуль ChestStealer | movement | high | 0 | 1 | 1
+inv_cleaner | Модуль InvCleaner | movement | medium | 0 | 1 | 1
+anti_void | Модуль AntiVoid | movement | high | 0 | 1 | 1
+auto_tool | Модуль AutoTool | movement | medium | 0 | 1 | 1
+auto_fish | Модуль AutoFish | movement | medium | 0 | 1 | 1
+auto_mine | Модуль AutoMine | movement | high | 0 | 1 | 1
+
+# --- Player, World & Server Exploits (32) ---
+blinkmodule | Модуль Blink | exploit | high | 0 | 1 | 1
+disabler | Модуль Disabler (обход античита) | exploit | high | 1 | 1 | 1
+grimdisabler | Модуль Grim Disabler | exploit | high | 0 | 1 | 1
+matrixdisabler | Модуль Matrix Disabler | exploit | high | 0 | 1 | 1
+vulcandisabler | Модуль Vulcan Disabler | exploit | high | 0 | 1 | 1
+intavedisabler | Модуль Intave Disabler | exploit | high | 0 | 1 | 1
+autobuy | Модуль AutoBuy (бот аукциона FT/HW/RW) | exploit | high | 0 | 1 | 1
+auto_buy | Модуль AutoBuy (бот аукциона) | exploit | high | 0 | 1 | 1
+autoauction | Модуль AutoAuction | exploit | high | 0 | 1 | 1
+ahhelper | Модуль AHHelper (помощник аукциона) | exploit | medium | 0 | 1 | 1
+auctionhelper | Модуль AuctionHelper | exploit | medium | 0 | 1 | 1
+funtimehelper | Модуль FunTimeHelper | exploit | high | 0 | 1 | 1
+fthelper | Модуль FTHelper (FunTime) | exploit | high | 0 | 1 | 1
+holyworldhelper | Модуль HolyWorldHelper | exploit | high | 0 | 1 | 1
+hwhelper | Модуль HWHelper (HolyWorld) | exploit | high | 0 | 1 | 1
+reallyworldhelper | Модуль ReallyWorldHelper | exploit | high | 0 | 1 | 1
+rwhelper | Модуль RWHelper (ReallyWorld) | exploit | high | 0 | 1 | 1
+spookyhelper | Модуль SpookyHelper (SpookyTime) | exploit | high | 0 | 1 | 1
+automyst | Модуль AutoMyst (авто-мистики) | exploit | high | 0 | 1 | 1
+automist | Модуль AutoMist (авто-мистики) | exploit | high | 0 | 1 | 1
+autoevent | Модуль AutoEvent | exploit | high | 0 | 1 | 1
+autoduels | Модуль AutoDuels | exploit | high | 0 | 1 | 1
+autoduel | Модуль AutoDuel | exploit | high | 0 | 1 | 1
+autoleave | Модуль AutoLeave | exploit | high | 0 | 1 | 1
+ktleave | Модуль KTLeave (выход из КТ) | exploit | high | 1 | 1 | 1
+ctleave | Модуль CTLeave (выход из КТ) | exploit | high | 1 | 1 | 1
+creeperfarm | Модуль CreeperFarm (бот) | exploit | high | 0 | 1 | 1
+autobrew | Модуль AutoBrew | exploit | medium | 0 | 1 | 1
+srpspoofer | Модуль SRPSpoofer (подмена ресурспака сервера) | exploit | high | 0 | 1 | 1
+serverrpspoofer | Модуль ServerRPSpoofer | exploit | high | 0 | 1 | 1
+polardisabler | Модуль Polar Disabler | exploit | high | 0 | 1 | 1
+spookydisabler | Модуль Spooky Disabler | exploit | high | 0 | 1 | 1
+
+# --- Injectors, Macros, Loaders & Bases (41) ---
+selfdestruct | Функция SelfDestruct (самоудаление чита) | injector | high | 0 | 1 | 1
+self_destruct | Функция SelfDestruct (самоудаление чита) | injector | high | 0 | 1 | 1
+vec.dll | DLL инжект-чита (vec.dll) | injector | high | 0 | 1 | 1
+kernel64.dll | DLL инжект-чита (kernel64.dll) | injector | high | 0 | 1 | 1
+unhookmodule | Функция Unhook (выгрузка чита перед проверкой) | injector | high | 0 | 1 | 1
+unhookclient | Функция Unhook (выгрузка чита перед проверкой) | injector | high | 0 | 1 | 1
+clickgui | Меню чита ClickGUI | injector | high | 0 | 1 | 1
+modulemanager | Внутренний класс чита ModuleManager | injector | high | 0 | 1 | 1
+hackmanager | Внутренний класс чита HackManager | injector | high | 0 | 1 | 1
+cheatmanager | Внутренний класс чита CheatManager | injector | high | 0 | 1 | 1
+rotationmanager | Внутренний класс чита RotationManager | injector | medium | 0 | 1 | 1
+opautoclicker | Кликер OP Auto Clicker | injector | high | 0 | 0 | 1
+gsautoclicker | Кликер GS Auto Clicker | injector | high | 0 | 0 | 1
+tinytask | Макрос TinyTask | injector | high | 0 | 0 | 1
+autohotkey | Скрипты/макросы AutoHotkey | injector | medium | 0 | 0 | 1
+xmousebutton | Макросы X-Mouse Button Control | injector | medium | 0 | 0 | 1
+cheatengine | Инструмент взлома памяти Cheat Engine | injector | high | 0 | 0 | 1
+extremeinjector | DLL-инжектор Extreme Injector | injector | high | 0 | 0 | 1
+xenosinjector | DLL-инжектор Xenos | injector | high | 0 | 0 | 1
+processhacker | Инструмент Process Hacker (возможен инжект/очистка) | injector | medium | 0 | 0 | 1
+systeminformer | Инструмент System Informer | injector | medium | 0 | 0 | 1
+bleachbit | Утилита очистки следов BleachBit | injector | medium | 0 | 0 | 1
+privazer | Утилита очистки следов PrivaZer | injector | medium | 0 | 0 | 1
+journaltrace | Анти-SS / работа с USN Journal | injector | low | 0 | 0 | 1
+yougame.biz | Форум читов YouGame | injector | high | 0 | 1 | 1
+blast.hk | Форум читов BlastHack | injector | high | 0 | 1 | 1
+lolz.live | Упоминание Lolz | injector | low | 0 | 0 | 1
+funpay | Площадка FunPay (возможна покупка чита) | injector | low | 0 | 0 | 1
+mantisclicker | Автокликер Mantis | injector | high | 0 | 1 | 1
+luvsyclicker | Автокликер Luvsy | injector | high | 0 | 1 | 1
+glockclicker | Автокликер GlockClicker | injector | high | 0 | 1 | 1
+speedautoclicker | Автокликер SpeedAutoClicker | injector | high | 0 | 0 | 1
+tapclicker | Автокликер TapClicker | injector | high | 0 | 0 | 1
+radiumclicker | Автокликер RadiumClicker | injector | high | 0 | 0 | 1
+sapphireclicker | Автокликер SapphireClicker | injector | high | 0 | 0 | 1
+kittenclicker | Автокликер KittenClicker | injector | high | 0 | 0 | 1
+bloody7 | ПО макросов Bloody7 | injector | medium | 0 | 0 | 1
+keydominator | ПО макросов Bloody KeyDominator | injector | medium | 0 | 0 | 1
+oscareditor | ПО макросов X7 Oscar Editor | injector | medium | 0 | 0 | 1
+functionregistry | База чита Expensive (FunctionRegistry — возможна переименованная паста) | injector | high | 1 | 1 | 1
+hack/module/modules | Пакет чит-модулей (hack/module/modules) | injector | high | 0 | 1 | 1
+click_gui | Меню чита ClickGUI | injector | high | 0 | 1 | 1
+
+# --- Expanded 2025-2026 YouGame, Ghost, Crystal, Mace & Anarchy DB (99) ---
+nowdlc | Чит-клиент NowDLC | client | high | 1 | 1 | 1
+now_dlc | Чит-клиент NowDLC | client | high | 1 | 1 | 1
+nightix | Чит-клиент Nightix | client | high | 1 | 1 | 1
+kimikoclient | Чит-клиент Kimiko | client | high | 0 | 1 | 1
+kitsuneclient | Чит-клиент Kitsune | client | high | 0 | 1 | 1
+nexgenrecode | Чит-клиент Nexgen Recode | client | high | 0 | 1 | 1
+deluxeclient | Чит-клиент Deluxe | client | high | 0 | 1 | 1
+silentcat | Гост-чит SilentCat | client | high | 0 | 1 | 1
+jirvential | Чит-клиент Jirvential | client | high | 0 | 1 | 1
+phasmaclient | Чит-клиент Phasma | client | high | 0 | 1 | 1
+bdsmclient | Чит-клиент BDSM Client | client | high | 0 | 1 | 1
+dlcultimate | Чит-клиент DLC Ultimate | client | high | 0 | 1 | 1
+wex$ide | Чит-клиент Wexside | client | high | 0 | 1 | 1
+melahack | Чит-клиент MelaHack | client | high | 0 | 1 | 1
+elytramacesmasher | Чит-мод ElytraMaceSmasher | client | high | 0 | 1 | 1
+cpvpmacros | Чит-макрос CPvP Macros | client | high | 0 | 1 | 1
+bravoclient | Чит-клиент Bravo | client | high | 0 | 1 | 1
+excellentupgrade | Чит-клиент Excellent Upgrade | client | high | 0 | 1 | 1
+expensiveupgrade | Чит-клиент Expensive Upgrade | client | high | 0 | 1 | 1
+expensiverecode | Чит-клиент Expensive Recode | client | high | 0 | 1 | 1
+deadcoderecode | Чит-клиент DeadCode Recode | client | high | 0 | 1 | 1
+rockstarrecode | Чит-клиент RockStar Recode | client | high | 0 | 1 | 1
+relakeclient | Чит-клиент Relake | client | high | 0 | 1 | 1
+troxillclient | Чит-клиент Troxill | client | high | 0 | 1 | 1
+dettexclient | Чит-клиент Dettex | client | high | 0 | 1 | 1
+anubisclient | Чит-клиент Anubis | client | high | 0 | 1 | 1
+avalonclient | Чит-клиент Avalon | client | high | 0 | 1 | 1
+eclipseclient | Чит-клиент Eclipse | client | high | 0 | 1 | 1
+aetherclient | Чит-клиент Aether | client | high | 0 | 1 | 1
+vortexclient | Чит-клиент Vortex | client | high | 0 | 1 | 1
+mirageclient | Чит-клиент Mirage | client | high | 0 | 1 | 1
+nyxclient | Чит-клиент Nyx | client | high | 0 | 1 | 1
+kronosclient | Чит-клиент Kronos | client | high | 0 | 1 | 1
+satanicclient | Чит-клиент Satanic | client | high | 0 | 1 | 1
+pandoraclient | Чит-клиент Pandora | client | high | 0 | 1 | 1
+zovclient | Чит-клиент ZOV | client | high | 0 | 1 | 1
+hydra_client | Чит-клиент Hydra | client | high | 0 | 1 | 1
+hydraclient | Чит-клиент Hydra | client | high | 0 | 1 | 1
+prestige.gg | Домен чита Prestige | client | high | 0 | 1 | 1
+remnantclient | Гост-чит Remnant Client | client | high | 0 | 1 | 1
+ghostclient.st | Домен гост-чита GhostClient.st | client | high | 0 | 1 | 1
+darkclient | Rust-инжектор DarkClient | client | high | 0 | 1 | 1
+glazedclient | Чит-аддон Glazed (DonutSMP) | client | high | 0 | 1 | 1
+glazed_addon | Чит-аддон Glazed | client | high | 0 | 1 | 1
+phantomclient | Гост-чит Phantom | client | high | 0 | 1 | 1
+blackoutaddon | Аддон Meteor BlackOut | client | high | 0 | 1 | 1
+rebirthclient | Кристал-чит Rebirth | client | high | 0 | 1 | 1
+paimonclient | Чит-клиент Paimon | client | high | 0 | 1 | 1
+kuraclient | Кристал-чит Kura | client | high | 0 | 1 | 1
+franciumclient | Кристал-чит Francium | client | high | 0 | 1 | 1
+asteriaclient | Гост-чит Asteria | client | high | 0 | 1 | 1
+hoshimiclient | Чит-клиент Hoshimi | client | high | 0 | 1 | 1
+exeterclient | Чит-клиент Exeter | client | high | 0 | 1 | 1
+haruclient | Гост-чит Haru | client | high | 0 | 1 | 1
+slinkyclient | Инжект-чит Slinky | client | high | 0 | 1 | 1
+entropyclient | Инжект-чит Entropy | client | high | 0 | 1 | 1
+dripclient | Инжект-чит Drip | client | high | 0 | 1 | 1
+whiteoutclient | Инжект-чит Whiteout | client | high | 0 | 1 | 1
+iceteaclient | Инжект-чит IceTea | client | high | 0 | 1 | 1
+itamiclient | Инжект-чит Itami | client | high | 0 | 1 | 1
+oyveyclient | Анархия-чит OyVey | client | high | 0 | 1 | 1
+novolineclient | Чит-клиент Novoline | client | high | 0 | 1 | 1
+diabloclient | Чит-клиент Diablo | client | high | 0 | 1 | 1
+adjustclient | Чит-клиент Adjust | client | high | 0 | 1 | 1
+sakuraclient | Чит-клиент Sakura | client | high | 0 | 1 | 1
+thunderhackrecode | Чит-клиент ThunderHack Recode | client | high | 0 | 1 | 1
+elytraboost | Модуль ElytraBoost | movement | high | 0 | 1 | 1
+macesmash | Модуль MaceSmash | combat | high | 0 | 0 | 1
+maceexploit | Модуль MaceExploit | combat | high | 0 | 1 | 1
+autodoublehand | Модуль AutoDoubleHand | combat | high | 0 | 1 | 1
+doublehand | Модуль DoubleHand | combat | high | 1 | 1 | 1
+autotrap | Модуль AutoTrap | combat | high | 1 | 1 | 1
+packetmine | Модуль PacketMine | exploit | high | 0 | 1 | 1
+instantmine | Модуль InstantMine | exploit | high | 0 | 1 | 1
+civbreak | Модуль CivBreak | combat | high | 0 | 1 | 1
+cevbreak | Модуль CevBreak | combat | high | 0 | 1 | 1
+autocity | Модуль AutoCity | combat | high | 1 | 1 | 1
+pistoncrystal | Модуль PistonCrystal | combat | high | 0 | 1 | 1
+pistonpush | Модуль PistonPush | combat | high | 0 | 1 | 1
+webswap | Модуль WebSwap | combat | high | 1 | 1 | 1
+autoweb | Модуль AutoWeb | combat | high | 1 | 1 | 1
+hitbox_expander | Модуль HitboxExpander | combat | high | 0 | 1 | 1
+reach_expander | Модуль ReachExpander | combat | high | 0 | 1 | 1
+morekb | Модуль MoreKB | combat | high | 1 | 1 | 1
+antivelocity | Модуль AntiVelocity | combat | high | 0 | 1 | 1
+shulkeresp | Модуль ShulkerESP | visual | high | 0 | 1 | 1
+oreesp | Модуль OreESP | visual | high | 1 | 1 | 1
+newchunks | Модуль NewChunks | visual | high | 1 | 1 | 1
+logoutspots | Модуль LogoutSpots | visual | high | 0 | 1 | 1
+pearlprediction | Модуль PearlPrediction | visual | high | 0 | 1 | 1
+bridgeassist | Модуль BridgeAssist | movement | high | 0 | 1 | 1
+godbridge | Модуль GodBridge | movement | high | 0 | 1 | 1
+invmanager | Модуль InvManager | exploit | medium | 1 | 1 | 1
+antivanish | Модуль AntiVanish | visual | high | 0 | 1 | 1
+streamproof | Модуль StreamProof (анти-демка) | injector | high | 0 | 1 | 1
+obsbypass | Модуль OBSBypass (анти-демка) | injector | high | 0 | 1 | 1
+screenshare_bypass | Анти-SS обход ScreenShare | injector | high | 0 | 1 | 1
+anti_ss | Анти-SS модуль | injector | high | 1 | 1 | 1
+handschanger | Визуал-мод HandsChanger | visual | medium | 0 | 1 | 1
+arktikclient | Чит-клиент Arktik | client | high | 0 | 1 | 1
+ru/arktik | Пакет чита Arktik | client | high | 0 | 1 | 1
+dev/arktik | Пакет защиты чита Arktik | client | high | 0 | 1 | 1
+arktik-anydesk | Фейковый AnyDesk чита Arktik (IP-пуллер / Freeze) | injector | high | 0 | 1 | 1
+anydeskrelayclient | Фейковый AnyDesk-релей чита (Arktik) | injector | high | 0 | 1 | 1
+anydeskpublicaddressdecoder | IP-пуллер AnyDesk чита (Arktik) | injector | high | 0 | 1 | 1
+anynet-root-ca-2.pem | Вшитый сертификат фейкового AnyDesk в чите | injector | high | 0 | 1 | 1
+com/adl/nativeprotect | Защита чита Arktik (ADL NativeProtect) | client | high | 0 | 1 | 1
+138.16.176.212 | Сервер AHK-лоадера чита (138.16.176.212/vpn) | injector | high | 0 | 1 | 1
+koffi.node | Нативный FFI-модуль Node.js (koffi-лоадер чита) | injector | high | 0 | 1 | 1

@@ -1,0 +1,4 @@
+*.bat -text
+*.md text eol=lf
+*.tsv text eol=lf
+*.txt text eol=lf
